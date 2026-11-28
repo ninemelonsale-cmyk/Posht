@@ -21,15 +21,34 @@ OUT = ROOT / "The-Fair-Play-Rule.mp4"
 for d in (AUDIO, BUILD, CAPTIONS):
     d.mkdir(parents=True, exist_ok=True)
 
-# Warm AU narrator for Melbourne audience; distinct kid character voices.
+# Warm AU narrator; kid voices. An (girl) spoken as "Anne"; Leo same Prep age.
 VOICES = {
     "narrator": "en-AU-NatashaNeural",
-    "an": "en-GB-MaisieNeural",  # young girl
-    "alyssa": "en-US-EmmaNeural",  # girl who likes to lead
-    "leo": "en-GB-ThomasNeural",  # friendly boy
+    "an": "en-GB-MaisieNeural",  # young girl (An / Anne)
+    "alyssa": "en-US-EmmaNeural",  # girl who likes to lead (no crown)
+    "leo": "en-GB-ThomasNeural",  # Prep-age boy — higher pitch below
 }
 
-# (id, speaker, text, image, rate, pitch)
+# Spoken "An" -> "Anne" for TTS; captions keep the spelling "An".
+def speak_text(caption: str) -> str:
+    # Order matters: An's before An; word-boundary style replacements.
+    out = caption.replace("An's", "Anne's")
+    # Replace standalone An (not inside Anne/Alyssa/and/etc.)
+    parts = []
+    i = 0
+    while i < len(out):
+        if out.startswith("An", i) and (i == 0 or not out[i - 1].isalpha()) and (
+            i + 2 >= len(out) or not out[i + 2].isalpha()
+        ):
+            parts.append("Anne")
+            i += 2
+        else:
+            parts.append(out[i])
+            i += 1
+    return "".join(parts)
+
+
+# (id, speaker, caption_text, image, rate, pitch)
 # rate/pitch as edge-tts strings
 LINES = [
     ("t01", "narrator", "The Fair-Play Rule. A story about being a good friend.", "00-title.jpg", "-5%", "+0Hz"),
@@ -45,7 +64,7 @@ LINES = [
     ("t11", "narrator", "An remembers the Fair-Play Rule: Good friends take turns choosing, and good friends include each other. You don't have to yell, and you don't have to be mean back. You can use a calm, strong voice and walk away!", "05-fairplay-badge.jpg", "+0%", "+0Hz"),
     ("t12", "an", "That's not very fair, Alyssa. If we can't take turns, I'm going to go play with someone else.", "06-calm-voice.jpg", "-5%", "+5Hz"),
     ("t13", "an", "Hi Leo! Can I play with you?", "07-find-leo.jpg", "+5%", "+10Hz"),
-    ("t14", "leo", "Sure, An! Do you want to go first, or should I?", "07-find-leo.jpg", "+5%", "+20Hz"),
+    ("t14", "leo", "Sure, An! Do you want to go first, or should I?", "07-find-leo.jpg", "+12%", "+45Hz"),
     ("t15", "an", "Let's take turns!", "08-take-turns.jpg", "+10%", "+15Hz"),
     ("t16", "alyssa", "Hey An... sorry I was being bossy. Can I play with you and Leo?", "09-apology.jpg", "-10%", "-5Hz"),
     ("t17", "an", "Yes! As long as we all share and take turns picking the game.", "09-apology.jpg", "+0%", "+5Hz"),
@@ -81,7 +100,7 @@ async def synthesize_one(line: tuple) -> Path:
     if out.exists() and out.stat().st_size > 0:
         return out
     communicate = edge_tts.Communicate(
-        text,
+        speak_text(text),  # "An" spoken as "Anne"
         VOICES[speaker],
         rate=rate,
         pitch=pitch,
