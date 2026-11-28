@@ -123,8 +123,129 @@ def srt_timestamp(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
-def wrap_caption(text: str, width: int = 42) -> str:
+FONTS_DIR = ROOT / "fonts"
+# Comic Neue Bold — rounded kids/storybook look (Vooks-ish)
+CAPTION_FONT = "Comic Neue"
+
+
+def wrap_caption(text: str, width: int = 28) -> str:
     return "\n".join(textwrap.wrap(text, width=width)) or text
+
+
+# Hand-tuned Vooks-style story beats (short, punchy, never a subtitle wall).
+PHRASE_OVERRIDES: dict[str, list[str]] = {
+    "t01": ["The Fair-Play Rule", "A story about being a good friend"],
+    "t02": [
+        "Meet An and Alyssa!",
+        "Best friends in Prep",
+        "They love playing together",
+        "Today… a giant castle!",
+    ],
+    "t03": ["Yay!", "Red block on top!"],
+    "t04": [
+        "No, An!",
+        "Only I get the red blocks",
+        "You find the yellow ones",
+        "I'm the Queen!",
+        "Do everything I say!",
+    ],
+    "t05": [
+        "Uh oh…",
+        "An's tummy feels squiggly",
+        "What if Alyssa gets mad?",
+        "So An goes along with it",
+    ],
+    "t06": ["Okay, Alyssa…", "Whatever you say"],
+    "t07": ["A little later…", "An brings the yellow blocks"],
+    "t08": ["Look, Alyssa!", "I found the yellow ones!"],
+    "t09": ["You can't play anymore", "One-person castle!", "Go away!"],
+    "t10": [
+        "Ouch.",
+        "That really hurt",
+        "An feels left out",
+        "What can you do?",
+    ],
+    "t11": [
+        "The Fair-Play Rule!",
+        "Good friends take turns",
+        "Good friends include each other",
+        "Use a calm, strong voice",
+        "Or walk away",
+    ],
+    "t12": [
+        "That's not very fair, Alyssa",
+        "If we can't take turns…",
+        "I'll play with someone else",
+    ],
+    "t13": ["Hi Leo!", "Can I play with you?"],
+    "t14": ["Sure, An!", "Want to go first?", "Or should I?"],
+    "t15": ["Let's take turns!"],
+    "t16": ["Hey An…", "Sorry I was being bossy", "Can I play too?"],
+    "t17": ["Yes!", "As long as we all share", "And take turns"],
+    "t18": ["Deal!"],
+    "t19": ["Look how happy An is!", "Three superpowers…"],
+    "t20": ["Superpower One!", "A calm, strong voice"],
+    "t21": ["Superpower Two!", "Walk away kindly"],
+    "t22": ["Superpower Three!", "Find a fair friend!"],
+    "t23": ["Your voice matters too!"],
+}
+
+
+def chunk_story_phrases(text: str, speaker: str, line_id: str | None = None) -> list[str]:
+    """Short Vooks-style on-screen phrases (prefer curated beats)."""
+    if line_id and line_id in PHRASE_OVERRIDES:
+        return list(PHRASE_OVERRIDES[line_id])
+
+    text = " ".join(text.split())
+    parts: list[str] = []
+    current = ""
+    for ch in text:
+        current += ch
+        if ch in ".!?":
+            parts.append(current.strip())
+            current = ""
+    if current.strip():
+        parts.append(current.strip())
+
+    pieces: list[str] = []
+    max_words = 6
+    max_chars = 36
+
+    for part in parts:
+        words = part.split()
+        if len(words) <= max_words and len(part) <= max_chars:
+            pieces.append(part)
+            continue
+        bucket: list[str] = []
+        for w in words:
+            trial = bucket + [w]
+            if len(trial) > max_words or len(" ".join(trial)) > max_chars:
+                if bucket:
+                    pieces.append(" ".join(bucket))
+                bucket = [w]
+            else:
+                bucket = trial
+        if bucket:
+            pieces.append(" ".join(bucket))
+
+    # Pull trailing orphans (1–2 words) back into previous phrase
+    merged: list[str] = []
+    for p in pieces:
+        if merged and len(p.split()) <= 2:
+            merged[-1] = f"{merged[-1]} {p}".strip()
+        else:
+            merged.append(p)
+    return merged or [text]
+
+
+def format_vooks_line(phrase: str) -> str:
+    """Keep most phrases as one bold story line; wrap only when needed."""
+    phrase = phrase.strip()
+    words = phrase.split()
+    if len(phrase) <= 26 or len(words) <= 5:
+        return phrase
+    mid = (len(words) + 1) // 2
+    return r"\N".join([" ".join(words[:mid]), " ".join(words[mid:])])
 
 
 def build_timeline() -> list[dict]:
@@ -160,35 +281,68 @@ def build_timeline() -> list[dict]:
     return timeline
 
 
+def phrase_windows(item: dict) -> list[tuple[float, float, str]]:
+    """Distribute short phrases across a spoken line's time window."""
+    phrases = chunk_story_phrases(item["text"], item["speaker"], item["id"])
+    start = item["start"]
+    # Prefer syncing to spoken audio
+    span = max(item["audio_dur"], 0.4)
+    weights = [max(len(p.split()), 1) for p in phrases]
+    total_w = sum(weights)
+    cursor = start
+    windows = []
+    for i, (phrase, w) in enumerate(zip(phrases, weights)):
+        share = span * (w / total_w)
+        dur = max(0.85, share)
+        if i == len(phrases) - 1:
+            end = start + span
+        else:
+            end = min(start + span, cursor + dur)
+            remaining_slots = len(phrases) - i - 1
+            max_end = start + span - remaining_slots * 0.6
+            end = min(end, max(cursor + 0.6, max_end))
+        if end <= cursor:
+            end = cursor + 0.6
+        windows.append((cursor, end, phrase))
+        cursor = end
+    return windows
+
+
 def write_srt(timeline: list[dict]) -> Path:
     srt_path = CAPTIONS / "fair-play.srt"
     chunks = []
-    for i, item in enumerate(timeline, start=1):
-        chunks.append(
-            f"{i}\n{srt_timestamp(item['start'])} --> {srt_timestamp(item['end'])}\n"
-            f"{wrap_caption(item['text'])}\n"
-        )
+    n = 1
+    for item in timeline:
+        for start, end, phrase in phrase_windows(item):
+            chunks.append(
+                f"{n}\n{srt_timestamp(start)} --> {srt_timestamp(end)}\n"
+                f"{wrap_caption(phrase, width=28)}\n"
+            )
+            n += 1
     srt_path.write_text("\n".join(chunks), encoding="utf-8")
     return srt_path
 
 
 def write_ass(timeline: list[dict]) -> Path:
-    """Styled burned-in captions for kids video."""
+    """Vooks-style kinetic story text: big outlined phrases in open sky space."""
     ass_path = CAPTIONS / "fair-play.ass"
-    header = """[Script Info]
+    # No boxes — thick outline + soft shadow like storybook kinetic type.
+    # Align 8 = top-center (empty sky above characters). Colours: &HAABBGGRR
+    header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920
 PlayResY: 1080
 WrapStyle: 0
 ScaledBorderAndShadow: yes
+Title: Fair-Play Rule Vooks-style captions
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Sans,48,&H00FFFFFF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
-Style: Narrator,DejaVu Sans,48,&H00FFFFFF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
-Style: An,DejaVu Sans,48,&H00E8FFF2,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
-Style: Alyssa,DejaVu Sans,48,&H00F0E8FF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
-Style: Leo,DejaVu Sans,48,&H00E8F8FF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+Style: Narrator,{CAPTION_FONT},88,&H00FFFFFF,&H000000FF,&H00402818,&H90000000,-1,0,0,0,100,100,1.5,0,1,8,5,8,160,160,56,1
+Style: An,{CAPTION_FONT},104,&H00C8FFE8,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Alyssa,{CAPTION_FONT},104,&H00E0D0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Leo,{CAPTION_FONT},104,&H00B8F0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Title,{CAPTION_FONT},112,&H00FFF0D0,&H000000FF,&H00301810,&H90000000,-1,0,0,0,100,100,2.5,0,1,11,6,8,180,180,70,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -211,13 +365,26 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     }
     events = []
     for item in timeline:
-        style = style_map.get(item["speaker"], "Default")
-        text = wrap_caption(item["text"]).replace("\n", r"\N")
-        # Escape ASS special chars
-        text = text.replace("{", r"\{").replace("}", r"\}")
-        events.append(
-            f"Dialogue: 0,{ass_time(item['start'])},{ass_time(item['end'])},{style},,0,0,0,,{text}"
-        )
+        style = style_map.get(item["speaker"], "Narrator")
+        if item["id"] == "t01":
+            style = "Title"
+        for start, end, phrase in phrase_windows(item):
+            body = format_vooks_line(phrase)
+            body = body.replace("{", r"\{").replace("}", r"\}")
+            # Bounce pop-in like kids story apps / Vooks kinetic type
+            if item["speaker"] == "narrator" and item["id"] != "t01":
+                tags = (
+                    r"{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)"
+                    r"\t(140,240,\fscx100\fscy100)}"
+                )
+            else:
+                tags = (
+                    r"{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)"
+                    r"\t(140,250,\fscx100\fscy100)}"
+                )
+            events.append(
+                f"Dialogue: 0,{ass_time(start)},{ass_time(end)},{style},,0,0,0,,{tags}{body}"
+            )
     ass_path.write_text(header + "\n".join(events) + "\n", encoding="utf-8")
     return ass_path
 
@@ -477,8 +644,9 @@ def build_video_segments(timeline: list[dict]) -> Path:
 
 
 def mux_and_caption(video: Path, audio: Path, ass: Path) -> Path:
-    # Escape path for ass filter
+    # Escape path for ass filter; fontsdir loads Comic Neue for Vooks-style type
     ass_esc = str(ass).replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
+    fonts_esc = str(FONTS_DIR).replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
     tmp = BUILD / "final_tmp.mp4"
     subprocess.check_call(
         [
@@ -489,7 +657,7 @@ def mux_and_caption(video: Path, audio: Path, ass: Path) -> Path:
             "-i",
             str(audio),
             "-vf",
-            f"ass={ass_esc}",
+            f"ass={ass_esc}:fontsdir={fonts_esc}",
             "-c:v",
             "libx264",
             "-preset",
