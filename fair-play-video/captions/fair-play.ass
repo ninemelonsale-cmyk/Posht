@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,48,&H00FFFFFF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+Style: Narrator,DejaVu Sans,48,&H00FFFFFF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+Style: An,DejaVu Sans,48,&H00E8FFF2,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+Style: Alyssa,DejaVu Sans,48,&H00F0E8FF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+Style: Leo,DejaVu Sans,48,&H00E8F8FF,&H000000FF,&H00201A14,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:05.88,Narrator,,0,0,0,,The Fair-Play Rule. A story about being a\Ngood friend.
+Dialogue: 0,0:00:06.16,0:00:17.01,Narrator,,0,0,0,,Meet An and Alyssa. They are best friends\Nin Prep! They love playing together at\Nrecess. Today, they are building a giant\Ncastle.
+Dialogue: 0,0:00:17.29,0:00:21.30,An,,0,0,0,,Yay! I'm going to put the red block on\Ntop!
+Dialogue: 0,0:00:21.58,0:00:31.22,Alyssa,,0,0,0,,No, An! Don't touch the red blocks. Only I\Nget the red blocks. You have to go find\Nyellow ones. And I'm the Queen, so you\Nhave to do everything I say!
+Dialogue: 0,0:00:31.50,0:00:46.55,Narrator,,0,0,0,,Uh oh. An really wanted to use the red\Nblock. An's tummy feels a little squiggly.\NAn thinks, if I say no, Alyssa might get\Nmad at me. So An just goes along with it.
+Dialogue: 0,0:00:46.83,0:00:51.32,An,,0,0,0,,Okay, Alyssa. Whatever you say.
+Dialogue: 0,0:00:51.60,0:00:55.42,Narrator,,0,0,0,,A little later, An brings back the yellow\Nblocks.
+Dialogue: 0,0:00:55.70,0:00:59.73,An,,0,0,0,,Look, Alyssa! I found the yellow ones!
+Dialogue: 0,0:01:00.01,0:01:05.53,Alyssa,,0,0,0,,Actually, you can't play anymore. This is\Na one-person castle now. Go away!
+Dialogue: 0,0:01:05.81,0:01:22.58,Narrator,,0,0,0,,Ouch. That really hurt An's feelings. An\Nfeels sad and left out. Sometimes, even\Nbest friends forget how to play fair. When\Na friend is being bossy or leaving you\Nout, what can you do?
+Dialogue: 0,0:01:22.86,0:01:37.48,Narrator,,0,0,0,,An remembers the Fair-Play Rule: Good\Nfriends take turns choosing, and good\Nfriends include each other. You don't have\Nto yell, and you don't have to be mean\Nback. You can use a calm, strong voice and\Nwalk away!
+Dialogue: 0,0:01:37.76,0:01:45.63,An,,0,0,0,,That's not very fair, Alyssa. If we can't\Ntake turns, I'm going to go play with\Nsomeone else.
+Dialogue: 0,0:01:45.91,0:01:49.44,An,,0,0,0,,Hi Leo! Can I play with you?
+Dialogue: 0,0:01:49.72,0:01:54.16,Leo,,0,0,0,,Sure, An! Do you want to go first, or\Nshould I?
+Dialogue: 0,0:01:54.44,0:01:56.50,An,,0,0,0,,Let's take turns!
+Dialogue: 0,0:01:56.78,0:02:02.21,Alyssa,,0,0,0,,Hey An... sorry I was being bossy. Can I\Nplay with you and Leo?
+Dialogue: 0,0:02:02.49,0:02:07.86,An,,0,0,0,,Yes! As long as we all share and take\Nturns picking the game.
+Dialogue: 0,0:02:08.14,0:02:10.02,Alyssa,,0,0,0,,Deal!
+Dialogue: 0,0:02:10.30,0:02:18.46,Narrator,,0,0,0,,Look how happy An is now! Remember, if a\Nfriend is being bossy or leaving you out,\Nyou have three superpowers.
+Dialogue: 0,0:02:18.74,0:02:26.20,Narrator,,0,0,0,,One: Use a calm, strong voice. I don't\Nlike that. Let's take turns.
+Dialogue: 0,0:02:26.48,0:02:32.53,Narrator,,0,0,0,,Two: Walk away without fighting. I'm going\Nto go play somewhere else.
+Dialogue: 0,0:02:32.81,0:02:36.38,Narrator,,0,0,0,,Three: Find a kind friend who plays fair!
+Dialogue: 0,0:02:36.66,0:02:40.84,Narrator,,0,0,0,,Because your voice matters, too!
