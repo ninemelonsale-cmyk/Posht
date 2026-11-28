@@ -1,0 +1,94 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Title: Brave Heart Kind Voice Vooks-style captions
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narrator,Comic Neue,88,&H00FFFFFF,&H000000FF,&H00402818,&H90000000,-1,0,0,0,100,100,1.5,0,1,8,5,8,160,160,56,1
+Style: An,Comic Neue,104,&H00C8FFE8,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Alyssa,Comic Neue,104,&H00E0D0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Leo,Comic Neue,104,&H00B8F0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Maya,Comic Neue,104,&H00F0D8FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Teacher,Comic Neue,96,&H00FFE8C0,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,1.5,0,1,9,5,8,160,160,52,1
+Style: Classmate,Comic Neue,104,&H00D8FFF0,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Title,Comic Neue,112,&H00FFF0D0,&H000000FF,&H00301810,&H90000000,-1,0,0,0,100,100,2.5,0,1,11,6,8,180,180,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.29,Title,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Brave Heart, Kind Voice
+Dialogue: 0,0:00:03.29,0:00:07.29,Title,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}When a best friend\Nisn't being fair
+Dialogue: 0,0:00:07.74,0:00:11.25,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Meet An and Alyssa!
+Dialogue: 0,0:00:11.25,0:00:14.76,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Best friends in Prep
+Dialogue: 0,0:00:14.76,0:00:20.03,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An has a big, kind heart
+Dialogue: 0,0:00:20.48,0:00:23.93,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Most days are fun…
+Dialogue: 0,0:00:23.93,0:00:28.25,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}But sometimes Alyssa is bossy
+Dialogue: 0,0:00:28.25,0:00:30.84,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}And sometimes… mean
+Dialogue: 0,0:00:31.29,0:00:32.14,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Alyssa…
+Dialogue: 0,0:00:32.14,0:00:34.18,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Can I have a turn?
+Dialogue: 0,0:00:34.18,0:00:35.37,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}With the blue chalk?
+Dialogue: 0,0:00:35.82,0:00:36.67,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}No!
+Dialogue: 0,0:00:36.67,0:00:41.03,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}I don't want to\Nplay with you
+Dialogue: 0,0:00:41.03,0:00:42.66,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Go away, An!
+Dialogue: 0,0:00:43.11,0:00:44.62,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Ouch.
+Dialogue: 0,0:00:44.62,0:00:52.17,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An's kind heart feels heavy
+Dialogue: 0,0:00:52.17,0:00:59.72,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Did I do something wrong?
+Dialogue: 0,0:01:00.17,0:01:03.54,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An walks away politely
+Dialogue: 0,0:01:03.54,0:01:07.76,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Maya and Leo are playing
+Dialogue: 0,0:01:08.21,0:01:09.98,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Hi Maya, hi Leo…
+Dialogue: 0,0:01:09.98,0:01:12.19,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Can I play with you?
+Dialogue: 0,0:01:12.64,0:01:14.42,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Don't play with An!
+Dialogue: 0,0:01:14.42,0:01:16.21,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Come play with me!
+Dialogue: 0,0:01:16.21,0:01:17.99,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Nobody play with An!
+Dialogue: 0,0:01:18.44,0:01:20.63,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Oh no…
+Dialogue: 0,0:01:20.63,0:01:26.11,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Alyssa is pulling kids away
+Dialogue: 0,0:01:26.11,0:01:31.59,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}So An has nobody left
+Dialogue: 0,0:01:32.04,0:01:40.00,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An feels lonely and small
+Dialogue: 0,0:01:40.00,0:01:46.37,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}That feels really scary
+Dialogue: 0,0:01:46.82,0:01:48.90,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An is quiet…
+Dialogue: 0,0:01:48.90,0:01:50.97,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}But not powerless!
+Dialogue: 0,0:01:50.97,0:01:53.73,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Three things to remember
+Dialogue: 0,0:01:54.18,0:01:55.48,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}One!
+Dialogue: 0,0:01:55.48,0:02:01.94,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}It is NOT An's fault
+Dialogue: 0,0:02:02.39,0:02:03.75,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Two!
+Dialogue: 0,0:02:03.75,0:02:10.57,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Alyssa is not the boss
+Dialogue: 0,0:02:11.02,0:02:12.04,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Three!
+Dialogue: 0,0:02:12.04,0:02:18.13,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Quiet kids can\Nget big help
+Dialogue: 0,0:02:18.13,0:02:21.17,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Quiet Brave Plan!
+Dialogue: 0,0:02:21.62,0:02:25.97,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Watch what An does…
+Dialogue: 0,0:02:26.42,0:02:27.44,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Step 1
+Dialogue: 0,0:02:27.44,0:02:30.50,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Walk away with a calm face
+Dialogue: 0,0:02:30.95,0:02:32.64,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}That's not kind
+Dialogue: 0,0:02:32.64,0:02:35.46,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}I'm going to get help
+Dialogue: 0,0:02:35.91,0:02:39.08,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}No arguing
+Dialogue: 0,0:02:39.08,0:02:43.83,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Head held high
+Dialogue: 0,0:02:44.28,0:02:45.55,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Step 2
+Dialogue: 0,0:02:45.55,0:02:48.72,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Tell a teacher right away
+Dialogue: 0,0:02:49.17,0:02:52.36,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Excuse me, Ms. Sarah
+Dialogue: 0,0:02:52.36,0:02:55.55,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Alyssa is telling everyone
+Dialogue: 0,0:02:55.55,0:02:59.54,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}not to play with me
+Dialogue: 0,0:02:59.99,0:03:06.62,Teacher,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}You did the\Nright thing, An!
+Dialogue: 0,0:03:06.62,0:03:12.15,Teacher,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Let's find a fun game
+Dialogue: 0,0:03:12.60,0:03:16.38,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Ms. Sarah helps An
+Dialogue: 0,0:03:16.38,0:03:19.20,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Find kind friends
+Dialogue: 0,0:03:19.65,0:03:22.85,Teacher,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}An would love to join!
+Dialogue: 0,0:03:22.85,0:03:26.04,Teacher,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Can she play with you?
+Dialogue: 0,0:03:26.49,0:03:27.34,Classmate,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Yes!
+Dialogue: 0,0:03:27.34,0:03:30.96,Classmate,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Come sit next to me, An!
+Dialogue: 0,0:03:30.96,0:03:33.14,Classmate,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}You can go first!
+Dialogue: 0,0:03:33.59,0:03:35.46,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Thank you!
+Dialogue: 0,0:03:35.91,0:03:40.60,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Look at An now!
+Dialogue: 0,0:03:40.60,0:03:45.28,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Quiet Brave Plan worked
+Dialogue: 0,0:03:45.28,0:03:49.97,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Kind friends who share
+Dialogue: 0,0:03:50.42,0:03:56.04,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Gentle hearts are wonderful
+Dialogue: 0,0:03:56.04,0:04:03.07,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}If someone turns kids away…
+Dialogue: 0,0:04:03.52,0:04:05.06,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Don't argue
+Dialogue: 0,0:04:05.06,0:04:07.36,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Just walk away
+Dialogue: 0,0:04:07.81,0:04:10.65,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}You did nothing wrong
+Dialogue: 0,0:04:10.65,0:04:13.50,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Alyssa isn't the boss
+Dialogue: 0,0:04:13.95,0:04:17.90,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Tell a teacher
+Dialogue: 0,0:04:17.90,0:04:23.16,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}"Can you help me?"
+Dialogue: 0,0:04:23.61,0:04:27.96,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}You deserve kind friends!

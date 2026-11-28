@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Title: Fair-Play Rule Vooks-style captions
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narrator,Comic Neue,88,&H00FFFFFF,&H000000FF,&H00402818,&H90000000,-1,0,0,0,100,100,1.5,0,1,8,5,8,160,160,56,1
+Style: An,Comic Neue,104,&H00C8FFE8,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Alyssa,Comic Neue,104,&H00E0D0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Leo,Comic Neue,104,&H00B8F0FF,&H000000FF,&H00201A10,&H90000000,-1,0,0,0,100,100,2,0,1,10,6,8,160,160,52,1
+Style: Title,Comic Neue,112,&H00FFF0D0,&H000000FF,&H00301810,&H90000000,-1,0,0,0,100,100,2.5,0,1,11,6,8,180,180,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:02.18,Title,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}The Fair-Play Rule
+Dialogue: 0,0:00:02.18,0:00:05.88,Title,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}A story about being\Na good friend
+Dialogue: 0,0:00:06.16,0:00:08.90,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Meet An and Alyssa!
+Dialogue: 0,0:00:08.90,0:00:11.63,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Best friends in Prep
+Dialogue: 0,0:00:11.63,0:00:14.37,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}They love playing together
+Dialogue: 0,0:00:14.37,0:00:17.10,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Today… a giant castle!
+Dialogue: 0,0:00:17.38,0:00:18.23,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Yay!
+Dialogue: 0,0:00:18.23,0:00:21.39,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Red block on top!
+Dialogue: 0,0:00:21.67,0:00:22.65,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}No, An!
+Dialogue: 0,0:00:22.65,0:00:25.58,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Only I get the red blocks
+Dialogue: 0,0:00:25.58,0:00:28.02,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}You find the yellow ones
+Dialogue: 0,0:00:28.02,0:00:29.49,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}I'm the Queen!
+Dialogue: 0,0:00:29.49,0:00:31.44,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Do everything I say!
+Dialogue: 0,0:00:31.72,0:00:33.49,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Uh oh…
+Dialogue: 0,0:00:33.49,0:00:37.04,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An's tummy feels squiggly
+Dialogue: 0,0:00:37.04,0:00:41.47,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}What if Alyssa gets mad?
+Dialogue: 0,0:00:41.47,0:00:46.79,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}So An goes along with it
+Dialogue: 0,0:00:47.07,0:00:48.87,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Okay, Alyssa…
+Dialogue: 0,0:00:48.87,0:00:51.56,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Whatever you say
+Dialogue: 0,0:00:51.84,0:00:53.26,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}A little later…
+Dialogue: 0,0:00:53.26,0:00:55.63,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An brings the yellow blocks
+Dialogue: 0,0:00:55.91,0:00:57.06,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Look, Alyssa!
+Dialogue: 0,0:00:57.06,0:00:59.94,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}I found the yellow ones!
+Dialogue: 0,0:01:00.22,0:01:02.98,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}You can't play anymore
+Dialogue: 0,0:01:02.98,0:01:04.36,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}One-person castle!
+Dialogue: 0,0:01:04.36,0:01:05.74,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Go away!
+Dialogue: 0,0:01:06.02,0:01:07.43,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Ouch.
+Dialogue: 0,0:01:07.43,0:01:11.66,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}That really hurt
+Dialogue: 0,0:01:11.66,0:01:17.30,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}An feels left out
+Dialogue: 0,0:01:17.30,0:01:22.94,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}What can you do?
+Dialogue: 0,0:01:23.22,0:01:25.42,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}The Fair-Play Rule!
+Dialogue: 0,0:01:25.42,0:01:28.35,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Good friends take turns
+Dialogue: 0,0:01:28.35,0:01:32.01,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Good friends include each other
+Dialogue: 0,0:01:32.01,0:01:35.67,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Use a calm, strong voice
+Dialogue: 0,0:01:35.67,0:01:37.86,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Or walk away
+Dialogue: 0,0:01:38.14,0:01:40.77,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}That's not very fair, Alyssa
+Dialogue: 0,0:01:40.77,0:01:43.39,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}If we can't take turns…
+Dialogue: 0,0:01:43.39,0:01:46.02,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}I'll play with someone else
+Dialogue: 0,0:01:46.30,0:01:47.30,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Hi Leo!
+Dialogue: 0,0:01:47.30,0:01:49.82,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Can I play with you?
+Dialogue: 0,0:01:50.10,0:01:51.05,Leo,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Sure, An!
+Dialogue: 0,0:01:51.05,0:01:52.94,Leo,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Want to go first?
+Dialogue: 0,0:01:52.94,0:01:54.35,Leo,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Or should I?
+Dialogue: 0,0:01:54.63,0:01:56.70,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Let's take turns!
+Dialogue: 0,0:01:56.98,0:01:57.86,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Hey An…
+Dialogue: 0,0:01:57.86,0:02:00.06,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Sorry I was being bossy
+Dialogue: 0,0:02:00.06,0:02:01.82,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Can I play too?
+Dialogue: 0,0:02:02.10,0:02:02.95,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Yes!
+Dialogue: 0,0:02:02.95,0:02:06.18,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}As long as we all share
+Dialogue: 0,0:02:06.18,0:02:07.48,An,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}And take turns
+Dialogue: 0,0:02:07.76,0:02:09.63,Alyssa,,0,0,0,,{\fad(60,70)\fscx55\fscy55\t(0,140,\fscx118\fscy118)\t(140,250,\fscx100\fscy100)}Deal!
+Dialogue: 0,0:02:09.91,0:02:15.79,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Look how happy An is!
+Dialogue: 0,0:02:15.79,0:02:18.14,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Three superpowers…
+Dialogue: 0,0:02:18.42,0:02:20.91,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Superpower One!
+Dialogue: 0,0:02:20.91,0:02:25.89,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}A calm, strong voice
+Dialogue: 0,0:02:26.17,0:02:28.59,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Superpower Two!
+Dialogue: 0,0:02:28.59,0:02:32.22,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Walk away kindly
+Dialogue: 0,0:02:32.50,0:02:33.69,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Superpower Three!
+Dialogue: 0,0:02:33.69,0:02:36.07,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Find a fair friend!
+Dialogue: 0,0:02:36.35,0:02:39.33,Narrator,,0,0,0,,{\fad(90,80)\fscx80\fscy80\t(0,140,\fscx108\fscy108)\t(140,240,\fscx100\fscy100)}Your voice matters too!
